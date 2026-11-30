@@ -1,3 +1,4 @@
+
 #ifndef ETUDIANT_H
 #define ETUDIANT_H
 
@@ -11,4 +12,4 @@ typedef struct {
 
 void afficher_etudiant(const Etudiant *e);
 
-#endif /* ETUDIANT_H */
+#endif
